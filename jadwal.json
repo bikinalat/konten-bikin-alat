@@ -202,5 +202,185 @@
   "jenis": "REELS",
   "video": "g1/36.mp4",
   "sampul": "g1/36-sampul.jpg"
+ },
+ {
+  "no": 37,
+  "judul": "Elpiji aslinya nggak bau",
+  "waktu": "2027-01-04T12:00:00+08:00",
+  "caption": "Gas elpiji aslinya nggak berbau. Bau menyengatnya sengaja ditambahin sebelum dijual, biar kalau bocor kamu cepat sadar.\nKalau suatu hari kecium: jangan nyalain api atau saklar listrik, buka pintu dan jendela, lepas regulatornya, terus bawa tabungnya ke tempat terbuka.\nSimpan dulu, semoga nggak pernah kepakai 🔖\n#FaktaUnik #Elpiji #BikinAlat",
+  "jenis": "IMAGE",
+  "gambar": "g2/37.jpg",
+  "url": "https://raw.githubusercontent.com/bikinalat/konten-bikin-alat/main/g2/37.jpg"
+ },
+ {
+  "no": 38,
+  "judul": "Bluetooth itu nama raja",
+  "waktu": "2027-01-04T17:00:00+08:00",
+  "caption": "Harald Gormsson, raja Denmark abad ke-10, dijuluki \"Bluetooth\" alias gigi biru.\nTahun 1996 namanya dipinjam buat nama sementara teknologi nirkabel yang mau nyatuin banyak perangkat.\nEh, keterusan sampai sekarang. Logonya juga gabungan dua huruf kuno dari inisial namanya.\nTag temanmu yang Bluetooth-nya susah nyambung 😅\n#FaktaUnik #Teknologi #BikinAlat",
+  "jenis": "IMAGE",
+  "gambar": "g2/38.jpg",
+  "url": "https://raw.githubusercontent.com/bikinalat/konten-bikin-alat/main/g2/38.jpg"
+ },
+ {
+  "no": 39,
+  "judul": "Ide QR code dari papan Go",
+  "waktu": "2027-01-04T20:00:00+08:00",
+  "caption": "Masahiro Hara dari Denso di Jepang lagi main Go pas jam istirahat. Lihat batu hitam putih berjejer di papan, muncul idenya:\npola hitam putih bisa nyimpen banyak informasi. Tahun 1994, jadilah QR code yang tiap hari kamu scan.\nIde bagus kadang datangnya pas lagi santai.\n#QRCode #FaktaUnik #BikinAlat",
+  "jenis": "IMAGE",
+  "gambar": "g2/39.jpg",
+  "url": "https://raw.githubusercontent.com/bikinalat/konten-bikin-alat/main/g2/39.jpg"
+ },
+ {
+  "no": 40,
+  "judul": "Kok Bisa Palang Parkir",
+  "waktu": "2027-01-05T12:00:00+08:00",
+  "caption": "Sering lompat-lompat di depan palang parkir tapi dicuekin? Wajar, yang dia cari itu logam, bukan kamu 😄\nRahasianya ada di bawah aspal. Alat apa lagi yang bikin kamu penasaran? Tulis di komentar, nanti kita bahas.\n#KokBisa #PalangParkir #FaktaTeknologi #BikinAlat",
+  "jenis": "REELS",
+  "video": "g2/buffer/40.mp4",
+  "sampul": "g2/40-sampul.jpg",
+  "url": "https://raw.githubusercontent.com/bikinalat/konten-bikin-alat/main/g2/buffer/40.mp4",
+  "thumbnailOffset": 31716
+ },
+ {
+  "no": 41,
+  "judul": "Curhat CCTV",
+  "waktu": "2027-01-05T17:00:00+08:00",
+  "caption": "CCTV-mu selama ini cuma nonton maling, atau udah bisa ngabarin kamu? 📹\nKirim ke temanmu yang ngecek CCTV cuma pas udah kejadian. Mau yang bisa bunyi duluan, ceritain tempatmu lewat DM @bikin.alat.\n#CurhatAlat #CCTV #KeamananRumah #BikinAlat",
+  "jenis": "REELS",
+  "video": "g2/buffer/41.mp4",
+  "sampul": "g2/41-sampul.jpg",
+  "url": "https://raw.githubusercontent.com/bikinalat/konten-bikin-alat/main/g2/buffer/41.mp4",
+  "thumbnailOffset": 29950
+ },
+ {
+  "no": 42,
+  "judul": "Jemuran lawan Hujan",
+  "waktu": "2027-01-05T20:00:00+08:00",
+  "caption": "Skor akhir 1-0. Yang pernah lari ambil jemuran sambil kepeleset sandal, absen dulu di komentar 🌧️ Kamu tim manual atau tim otomatis?\n#ManualVsOtomatis #Jemuran #MusimHujan #BikinAlat",
+  "jenis": "REELS",
+  "video": "g2/buffer/42.mp4",
+  "sampul": "g2/42-sampul.jpg",
+  "url": "https://raw.githubusercontent.com/bikinalat/konten-bikin-alat/main/g2/buffer/42.mp4",
+  "thumbnailOffset": 28016
+ },
+ {
+  "no": 43,
+  "judul": "Kamu bilang, kami nangkep",
+  "waktu": "2027-01-06T12:00:00+08:00",
+  "caption": "Nggak perlu tahu istilah teknisnya. Cerita aja pakai bahasamu sendiri, kayak curhat ke teman.\nUrusan nerjemahin jadi alat, itu bagian kami.\nApa yang paling bikin kamu capek akhir-akhir ini? Ceritain lewat DM @bikin.alat\n#BikinAlat #IoT #Otomasi",
+  "jenis": "IMAGE",
+  "gambar": "g2/43.jpg",
+  "url": "https://raw.githubusercontent.com/bikinalat/konten-bikin-alat/main/g2/43.jpg"
+ },
+ {
+  "no": 44,
+  "judul": "Bug yang ini ngengat beneran",
+  "waktu": "2027-01-06T17:00:00+08:00",
+  "caption": "Tahun 1947, komputer raksasa Mark II di Harvard bermasalah. Pas dicek, ada ngengat nyangkut di dalamnya.\nNgengatnya ditempel di buku catatan, ditulisin \"first actual case of bug being found\".\nIstilah \"bug\" sendiri udah dipakai insinyur jauh sebelum itu, makanya mereka nganggep ini lucu.\n(Gambar ngengatnya cuma ilustrasi.)\n#FaktaUnik #Komputer #BikinAlat",
+  "jenis": "IMAGE",
+  "gambar": "g2/44.jpg",
+  "url": "https://raw.githubusercontent.com/bikinalat/konten-bikin-alat/main/g2/44.jpg"
+ },
+ {
+  "no": 45,
+  "judul": "Remot mati? Cek pakai HP",
+  "waktu": "2027-01-06T20:00:00+08:00",
+  "caption": "Remot TV ngomong pakai cahaya inframerah yang nggak kelihatan mata, tapi kamera HP sering bisa lihat.\nBuka kamera, arahin ujung remotnya, terus pencet tombol apa aja. Ada cahaya ungu atau putih? Lampunya masih hidup.\nNggak kelihatan? Coba kamera depan dulu, soalnya sebagian kamera belakang nyaring inframerah.\nMasih nggak ada juga, ganti baterainya.\nCoba sekarang, terus tulis hasilnya di komentar 👇\n#TipsRumah #Inframerah #BikinAlat",
+  "jenis": "IMAGE",
+  "gambar": "g2/45.jpg",
+  "url": "https://raw.githubusercontent.com/bikinalat/konten-bikin-alat/main/g2/45.jpg"
+ },
+ {
+  "no": 46,
+  "judul": "Kok Bisa Lampu Jalan",
+  "waktu": "2027-01-07T12:00:00+08:00",
+  "caption": "Lampu jalan nyala siang bolong? Belum tentu rusak, bisa jadi dia cuma ketipu 🌥️\nCoba nanti magrib perhatiin lampu depan rumahmu, terus tulis di komentar alat apa lagi yang mau kamu tahu rahasianya.\n#KokBisa #LampuJalan #SensorCahaya #BikinAlat",
+  "jenis": "REELS",
+  "video": "g2/buffer/46.mp4",
+  "sampul": "g2/46-sampul.jpg",
+  "url": "https://raw.githubusercontent.com/bikinalat/konten-bikin-alat/main/g2/buffer/46.mp4",
+  "thumbnailOffset": 30116
+ },
+ {
+  "no": 47,
+  "judul": "Curhat Tanaman",
+  "waktu": "2027-01-07T17:00:00+08:00",
+  "caption": "Daun layu belum tentu haus. Bisa jadi akarnya malah kebanyakan air 🪴 Coba colok jarimu ke tanahnya dulu sebelum nyiram.\nSimpan, terus kirim ke yang hobinya nyiram tiap sore.\n#CurhatAlat #TanamanHias #TipsTanaman #BikinAlat",
+  "jenis": "REELS",
+  "video": "g2/buffer/47.mp4",
+  "sampul": "g2/47-sampul.jpg",
+  "url": "https://raw.githubusercontent.com/bikinalat/konten-bikin-alat/main/g2/buffer/47.mp4",
+  "thumbnailOffset": 30516
+ },
+ {
+  "no": 48,
+  "judul": "Ngitung Seribu Kardus",
+  "waktu": "2027-01-07T20:00:00+08:00",
+  "caption": "312... atau 213 ya? Tag temanmu di gudang yang kalau lagi ngitung nggak boleh diajak ngobrol 📦\nKamu tim manual atau tim otomatis?\n#ManualVsOtomatis #Gudang #StokBarang #BikinAlat",
+  "jenis": "REELS",
+  "video": "g2/buffer/48.mp4",
+  "sampul": "g2/48-sampul.jpg",
+  "url": "https://raw.githubusercontent.com/bikinalat/konten-bikin-alat/main/g2/buffer/48.mp4",
+  "thumbnailOffset": 29283
+ },
+ {
+  "no": 49,
+  "judul": "Colokan panas itu alarm",
+  "waktu": "2027-01-08T12:00:00+08:00",
+  "caption": "Colokan atau stop kontak yang panas itu tanda ada yang nggak beres.\nSering karena colokannya longgar atau terlalu banyak alat di satu titik.\nMatiin dulu listriknya dari MCB, baru dicabut, dan jangan dipakai lagi sebelum dicek.\nKalau ada bekas gosong, meleleh, atau bau hangus, panggil tukang listrik ya.\nMalam ini coba lirik colokan kulkas dan rice cooker di rumahmu, masih mulus nggak?\n#TipsRumah #Listrik #BikinAlat",
+  "jenis": "IMAGE",
+  "gambar": "g2/49.jpg",
+  "url": "https://raw.githubusercontent.com/bikinalat/konten-bikin-alat/main/g2/49.jpg"
+ },
+ {
+  "no": 50,
+  "judul": "Sebelum DM, foto tiga ini",
+  "waktu": "2027-01-08T17:00:00+08:00",
+  "caption": "Mau dibikinin alat tapi bingung mulai dari mana? Kirim tiga foto ini aja:\ntempat alatnya bakal dipasang, bagian yang bikin masalah, sama colokan listrik terdekat.\nDari situ kita udah bisa mulai ngobrolin solusinya.\nSimpan dulu, siapa tahu besok butuh 🔖 DM @bikin.alat\n#BikinAlat #IoT #SmartHome",
+  "jenis": "IMAGE",
+  "gambar": "g2/50.jpg",
+  "url": "https://raw.githubusercontent.com/bikinalat/konten-bikin-alat/main/g2/50.jpg"
+ },
+ {
+  "no": 51,
+  "judul": "Tombol ajaib",
+  "waktu": "2027-01-08T20:00:00+08:00",
+  "caption": "Satu tombol, satu pekerjaan yang langsung beres sendiri. Nyiram tanaman? Ngasih makan ikan? Matiin semua lampu dari kasur?\nTulis tombolmu di komentar, yang paling seru kita bahas di postingan berikutnya 👇\n#BikinAlat #Otomasi #SmartHome",
+  "jenis": "IMAGE",
+  "gambar": "g2/51.jpg",
+  "url": "https://raw.githubusercontent.com/bikinalat/konten-bikin-alat/main/g2/51.jpg"
+ },
+ {
+  "no": 52,
+  "judul": "Kok Bisa Keran Otomatis",
+  "waktu": "2027-01-09T12:00:00+08:00",
+  "caption": "Ternyata tiap goyang-goyang tangan di depan keran, kamu lagi nyari cahaya yang nggak kelihatan 🪄\nSiapa yang pernah dicuekin keran mal? Tulis juga alat apa lagi yang mau dibahas.\n#KokBisa #KeranOtomatis #Inframerah #BikinAlat",
+  "jenis": "REELS",
+  "video": "g2/buffer/52.mp4",
+  "sampul": "g2/52-sampul.jpg",
+  "url": "https://raw.githubusercontent.com/bikinalat/konten-bikin-alat/main/g2/buffer/52.mp4",
+  "thumbnailOffset": 28950
+ },
+ {
+  "no": 53,
+  "judul": "Curhat Telur Tetas",
+  "waktu": "2027-01-09T17:00:00+08:00",
+  "caption": "21 hari, dan yang jaga harus melek terus? Kasihan telurnya, kasihan juga yang jaga 🥚\nYang ternak atau hobi netasin telur, bagian mana yang paling sering kelewat: panasnya, baliknya, atau mati lampunya?\n#CurhatAlat #MesinTetas #TernakAyam #BikinAlat",
+  "jenis": "REELS",
+  "video": "g2/buffer/53.mp4",
+  "sampul": "g2/53-sampul.jpg",
+  "url": "https://raw.githubusercontent.com/bikinalat/konten-bikin-alat/main/g2/buffer/53.mp4",
+  "thumbnailOffset": 31550
+ },
+ {
+  "no": 54,
+  "judul": "Ngasih Makan Ikan",
+  "waktu": "2027-01-09T20:00:00+08:00",
+  "caption": "Dikasih dobel buat nebus yang kelupaan itu malah bikin airnya keruh 🐟 Tag yang punya akuarium atau kolam.\nKamu tim manual atau tim otomatis?\n#ManualVsOtomatis #PakanIkan #Akuarium #BikinAlat",
+  "jenis": "REELS",
+  "video": "g2/buffer/54.mp4",
+  "sampul": "g2/54-sampul.jpg",
+  "url": "https://raw.githubusercontent.com/bikinalat/konten-bikin-alat/main/g2/buffer/54.mp4",
+  "thumbnailOffset": 25950
  }
 ]
